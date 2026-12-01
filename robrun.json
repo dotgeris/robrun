@@ -1,6 +1,6 @@
 {
     "active": true,
-    "dumped_at": "2026-11-30 04:09",
+    "dumped_at": "2026-12-01 06:54",
     "source": "GameAssembly.dll",
     "offsets": {
         "bld_cameras": 112,
@@ -55,6 +55,14 @@
         "il_shine_duration": 56,
         "il_shine_settings": 24,
         "il_time_cell": 88,
+        "pl_data_clan": 56,
+        "pl_data_entity_id": 32,
+        "pl_data_nickname": 48,
+        "pl_data_public_id": 40,
+        "pl_slot_data": 16,
+        "pl_slot_desc": 24,
+        "pl_slots_dict": 16,
+        "pl_slots_model": 1232,
         "plot_compound_wall": 104,
         "plot_data": 16,
         "plot_description": 40,
