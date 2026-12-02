@@ -1,7 +1,7 @@
 {
   "game": "Rob Run",
   "active": true,
-  "dumped_at": "2026-11-20 17:14",
+  "dumped_at": "2026-12-02 19:46",
   "count": 330,
   "offsets": {
     "battle_model_ti": 136709736,
@@ -100,8 +100,8 @@
     "slot_nick": 32,
     "str_len": 16,
     "str_chars": 20,
-    "gc_nsects": 141404120,
-    "gc_sects": 141964192,
+    "gc_nsects": 141263192,
+    "gc_sects": 141823264,
     "gc_max_sects": 81920,
     "peb_ldr": 24,
     "ldr_list": 32,
@@ -122,7 +122,7 @@
     "brain_cam": 80,
     "cam_fov": 360,
     "item_desc_ti": 136883400,
-    "slot_ti": 136899304,
+    "slot_ti": 136676464,
     "desc_type": 32,
     "desc_rarity": 48,
     "desc_ammo_fn": 104,
@@ -317,7 +317,7 @@
     "hier_cnt": 40,
     "arr_len": 24,
     "dict_buckets": 16,
-    "cham_ti": 136298896,
+    "cham_ti": 136427104,
     "cham_mat": 136,
     "cham_ctor": 103418256,
     "cham_shared": 103286480,
@@ -333,6 +333,6 @@
     "cham_skin_ti": 136753568,
     "cham_mesh_ti": 136292720,
     "cham_sex_ti": 136674384,
-    "cham_res_ti": 136360384
+    "cham_res_ti": 136487784
   }
 }
